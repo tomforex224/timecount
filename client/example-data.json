@@ -1,0 +1,82 @@
+{
+  "key": "toprocketgirls",
+  "ttk_gft_trans": [
+    {
+      "tiktok_username": "toprocketgirls",
+      "event_msg_id": "7584734499789654792",
+      "event_create_time": "2025-12-17T08:04:32.022Z",
+      "gift_id": 13651,
+      "repeat_count": 1,
+      "diamond_count": 1,
+      "user_id": "6730240971122000898",
+      "user_nickname": "🐸.\"สดุดรัก\"ปลาดุ  กน้อย!.🐸",
+      "user_unique_id": "yingchu15",
+      "user_profile_picture_urls": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-avt-0068/b5f38cd7f70294be86246ca2411105c29~tplv-tiktokx-cropcenter:100:100.webp?dr=14579&refresh_token=f5d0fba5&x-expires=1766131200&x-signature=NUGQG%2FWvaKtXOR1zmildS5HF5FA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=sg1",
+      "repeat_end": 1,
+      "gift_picture_url": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/b342e28d73dac6547e0b3e2ad57f6597.png~tplv-obj.png",
+      "gift_name": "Popular Vote",
+      "gift_type": 1,
+      "total_diamond": 1
+    }
+  ],
+  "battle_summary": {
+    "battle_id": "ede9dac9-926a-470e-83cf-12c1d0c38489",
+    "battle_mode_id": "3ba7335a-d5ad-44fb-a384-0f9ecc15fd4d",
+    "session": {
+      "id": "ede9dac9-926a-470e-83cf-12c1d0c38489",
+      "battle_mode_id": "3ba7335a-d5ad-44fb-a384-0f9ecc15fd4d",
+      "battle_status": "LIVE",
+      "start_time": "2025-12-17T07:41:38.706789Z",
+      "end_time": null,
+      "winner_slot": null,
+      "created_at": "2025-12-17T06:59:53.765471Z",
+      "updated_at": null,
+      "owner_user_id": "e7afb04f-da14-4377-bb08-1e47e8b8b737",
+      "tiktok_username": "toprocketgirls"
+    },
+    "participants": [
+      {
+        "id": "116fe2cb-85f3-425f-a8f8-3cb291bd5c7f",
+        "battle_id": "ede9dac9-926a-470e-83cf-12c1d0c38489",
+        "slot": 2,
+        "user_id": "player_002",
+        "username": "IdolTwo",
+        "avatar_url": "https://marketplace.canva.com/MACHgKQVRI4/2/thumbnail_large-1/canva-happy-man-with-the-thumbs-up---isolated-MACHgKQVRI4.png",
+        "score": 94,
+        "gift_shipment_count": 31,
+        "is_winner": false
+      },
+      {
+        "id": "fffb445c-7264-4581-aa10-aba6652ae721",
+        "battle_id": "ede9dac9-926a-470e-83cf-12c1d0c38489",
+        "slot": 1,
+        "user_id": "player_001",
+        "username": "IdolOne",
+        "avatar_url": "https://marketplace.canva.com/MACvdR_-Idw/1/thumbnail_large-1/canva-ecstatic-young-man-giving-a-thumbs-up-MACvdR_-Idw.png",
+        "score": 163,
+        "gift_shipment_count": 38,
+        "is_winner": false
+      }
+    ],
+    "gift_rules": [
+      {
+        "id": "6fedea88-8a41-4d71-ae65-b67727fc9ed1",
+        "battle_mode_id": "3ba7335a-d5ad-44fb-a384-0f9ecc15fd4d",
+        "gift_id": 5655,
+        "slot": 1,
+        "created_at": "2025-12-15T02:23:57.428144Z",
+        "updated_at": null,
+        "is_active": true
+      },
+      {
+        "id": "2590a8b1-6f34-49e0-8994-113edc437e62",
+        "battle_mode_id": "3ba7335a-d5ad-44fb-a384-0f9ecc15fd4d",
+        "gift_id": 5269,
+        "slot": 2,
+        "created_at": "2025-12-15T02:23:57.428144Z",
+        "updated_at": null,
+        "is_active": true
+      }
+    ]
+  }
+}
